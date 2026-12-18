@@ -52,8 +52,7 @@ I hope to understand not only how to build better AI systems, but also how these
 
 1. **Relational Response Fields: A General Theory of Black-Box LLM Response Consistency and Recovery**  
    <span style="color:#8B0000; font-weight:600;">Zichen Song</span>, Tamer Abuhmed, Zhongfeng Kang
-   
-   *ICLR 2027 (Main Conference)*, **Accepted**
+    *ICLR 2027 (Main Conference)*, **Accepted**
 
 1. **Optimization and Robustness-Informed Membership Inference Attacks for Large Language Models**  
    <span style="color:#8B0000; font-weight:600;">Zichen Song</span>, Ming Li, Yao Shu*  
